@@ -1,0 +1,27 @@
+{
+  "name": "sentry-dogescript",
+  "version": "0.1.0",
+  "description": "wow such error monitoring very Sentry SDK much dogescript",
+  "license": "MIT",
+  "main": "dist/sentry.js",
+  "files": [
+    "dist/sentry.js",
+    "src/sentry.djs",
+    "README.md"
+  ],
+  "type": "commonjs",
+  "keywords": [
+    "sentry",
+    "dogescript",
+    "wow"
+  ],
+  "scripts": {
+    "build": "dogescript src/sentry.djs --beautify > dist/sentry.js",
+    "prepack": "npm run build",
+    "mock": "PORT=3004 node mock-ingest.js",
+    "example": "npm run build && cd examples && npm install --silent && npm start"
+  },
+  "devDependencies": {
+    "dogescript": "2.4.3"
+  }
+}

@@ -1,0 +1,6 @@
+node_modules/
+*.tgz
+
+# compiler output for examples/ — dist/sentry.js is intentionally NOT ignored,
+# it is the package's `main` and ships in the tarball
+examples/example.js

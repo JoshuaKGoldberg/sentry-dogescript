@@ -1,0 +1,17 @@
+{
+  "name": "sentry-dogescript-example",
+  "version": "0.0.0",
+  "private": true,
+  "description": "much demo. very wire. wow.",
+  "type": "commonjs",
+  "scripts": {
+    "build": "dogescript example.djs --beautify > example.js",
+    "start": "npm run build && node example.js"
+  },
+  "dependencies": {
+    "sentry-dogescript": "file:.."
+  },
+  "devDependencies": {
+    "dogescript": "2.4.3"
+  }
+}
