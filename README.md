@@ -5,6 +5,8 @@
 > not an official Sentry SDK, is not affiliated with or supported by Sentry, and is
 > nowhere near production-ready. Do not point it at anything you care about.
 
+<img align="right" alt="Stylized Dogescript logo in Sentry style" src="./logo.png">
+
 wow. such error monitoring. very Sentry SDK. much [Dogescript](https://github.com/dogescript/dogescript).
 
 `init`, `captureMessage`, `captureException` — written in Dogescript, compiled to
